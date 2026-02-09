@@ -1,0 +1,74 @@
+ <!-- /* position
+1)static :- default
+2)relative
+3)absolute
+4)fixed
+5)sticky */ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* #rel{
+            border: 3px solid blue;
+            width: 200px;
+            height: 200px;
+            position: relative;
+            /*after writing the outer box position as relative it came inside*/
+
+        /* }
+        #abs:hover{
+            position: absolute;
+            right: 40px;
+            bottom: 40px;
+
+
+        }
+        #abs1{
+            position: absolute;
+            right: 40px;
+            top: 40px;
+        } */ 
+         body{
+            margin: 0;
+         }
+         #div1{
+            background-color: blue;
+            height: 100vh;
+            width: 100%;
+         }
+         #div2{
+            background-color: blueviolet;
+            height: 100vh;
+            width: 100%;
+         }
+         #div3{
+            background-color: green;
+            
+            width: 100%;
+            position: sticky;
+            top: 1px;
+
+         }
+         #div4{
+            background-color: red;
+            height: 100vh;
+            width: 100%;
+         }
+    </style>
+</head>
+<body>
+    <!-- <div id="rel">
+        <div id="abs">Absolute</div>
+        <div id="abs1">Absolute1</div>
+    </div> -->
+
+    <div id="div1">Div1</div>
+    <div id="div2">Div2</div>
+    <div id="div3">Div3</div>
+    <div id="div4">Div4</div>
+</body>
+</html>

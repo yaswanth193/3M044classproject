@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Grid Layout</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    padding-top: 60px;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+/* Container */
+.container {
+    width: 80%;
+    margin: auto;
+    display: grid;
+    gap: 20px;
+}
+
+/* Images */
+.images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.images img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border: 1px solid #666;
+}
+
+/* Video section */
+.video-section {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 15px;
+}
+
+iframe {
+    width: 100%;
+    height: 220px;
+    border: 1px solid #666;
+}
+
+.desc {
+    background: #eee;
+    padding: 10px;
+}
+
+/* Address & Notes */
+.info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.box {
+    background: #eee;
+    padding: 15px;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- Player Images -->
+    <div class="images">
+        <!-- Virat Kohli -->
+        <img src="https://i.pinimg.com/736x/0e/99/4b/0e994bbf0848f5582a27d1ce14b66e7f.jpg" alt="Virat Kohli">
+
+        <!-- AB de Villiers -->
+        <img src="https://i.pinimg.com/1200x/12/ae/76/12ae76ccf0d2e0ddc8dc2e7073104107.jpg" alt="AB de Villiers">
+
+        <!-- KL Rahul -->
+        <img src="https://i.pinimg.com/736x/d0/4b/0c/d04b0cf05a99f06231dac49db153662e.jpg" alt="KL Rahul">
+    </div>
+
+    <!-- RCB Video -->
+    <div class="video-section">
+        <iframe
+            src="https://www.youtube.com/embed/z62k_-_SWiI"
+            allowfullscreen>
+        </iframe>
+
+        <div class="desc">
+            <b>RCB Match Highlights</b>
+            <p>
+                This video shows highlights of a Royal Challengers Bangalore match.
+                The video and its description are placed side by side using CSS Grid.
+            </p>
+        </div>
+    </div>
+
+    <!-- Address & Notes -->
+    <div class="info">
+        <div class="box">
+            <b>Address</b><br>
+            Bengaluru<br>
+            Karnataka<br>
+            India
+        </div>
+
+        <div class="box">
+            <b>Important Notes</b>
+            <ul>
+                <li>CSS Grid is used</li>
+                <li>Navbar is fixed</li>
+                <li>Simple layout</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+    Privacy
+</footer>
+
+</body>
+</html>

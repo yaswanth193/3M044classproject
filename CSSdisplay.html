@@ -1,0 +1,43 @@
+<!-- display
+1)inline
+2)block
+3)inline-block
+4)none: it displays nothing if we use
+5)grid: vertical
+6)flex: horizontal -->
+<!-- /*inline :- width and height not applicable
+inline-block:- here it is applicable if we give */ -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #div1{
+            background-color: aqua;
+            display: inline;
+        }
+        #span1{
+            background-color: chocolate;
+            display: block;
+        }
+        #span12{
+            background-color: cornsilk;
+            visibility: hidden;
+            height: 50px;
+            width: 50px;
+        }
+        #div2{
+            background-color: rgb(51, 0, 255);
+        }
+    </style>
+</head>
+<body>
+    <div id="div1">This is div element</div>
+    <span id="span1">This is span element</span>
+    <span id="span12">This is span element2</span>
+    <div id="div2">This is div element2</div>
+</body>
+</html>
